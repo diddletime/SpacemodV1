@@ -1,0 +1,43 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "foundry.veil.forge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "${mod_id}.refmap.json",
+  "plugin": "foundry.veil.VeilMixinPlugin",
+  "mixins": [
+    "DeferredRegisterMixin",
+    "RegistriesMixin",
+    "resources.PathPackResourcesMixin"
+  ],
+  "client": [
+    "client.MinecraftMixin",
+    "client.RenderTypeMixin",
+    "client.debug.vanilla.DebugLevelRendererMixin",
+    "client.dynamicbuffer.LevelRendererMixin",
+    "client.perspective.iris.PipelineManagerMixin",
+    "client.perspective.sodium.OcclusionCullerMixin",
+    "client.perspective.sodium.RenderRegionMixin",
+    "client.perspective.sodium.RenderSectionManagerAccessor",
+    "client.perspective.sodium.RenderSectionManagerMixin",
+    "client.perspective.sodium.RenderSectionMixin",
+    "client.perspective.sodium.SodiumWorldRendererMixin",
+    "client.perspective.vanilla.LevelRendererMixin",
+    "compat.iris.IrisRenderingPipelineAccessor",
+    "compat.sodium.BlockRendererMixin",
+    "compat.sodium.ChunkMeshFormatsMixin",
+    "compat.sodium.ChunkShaderOptionsMixin",
+    "compat.sodium.ChunkVertexConsumerMixin",
+    "compat.sodium.ChunkVertexEncoderVertexMixin",
+    "compat.sodium.DefaultFluidRendererMixin",
+    "compat.sodium.DefaultShaderInterfaceMixin",
+    "compat.sodium.RenderSectionManagerAccessor",
+    "compat.sodium.ShaderChunkRendererMixin",
+    "compat.sodium.ShaderLoaderMixin",
+    "compat.sodium.SodiumWorldRendererAccessor",
+    "compat.sodium.SortedRenderListsAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

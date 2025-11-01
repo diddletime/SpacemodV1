@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "foundry.veil.mixin.debug",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "${mod_id}.refmap.json",
+  "plugin": "foundry.veil.VeilMixinPlugin",
+  "mixins": [
+    "SimpleReloadInstanceMixin"
+  ],
+  "client": [
+    "accessor.DebugGameRendererAccessor",
+    "accessor.DebugLevelRendererAccessor",
+    "accessor.DebugPostChainAccessor",
+    "client.DebugAutoStorageIndexBufferMixin",
+    "client.DebugGlDebugMixin",
+    "client.DebugKeyboardHandlerMixin",
+    "client.DebugLevelRendererMixin",
+    "client.DebugMainMixin",
+    "client.DebugMinecraftMixin",
+    "client.DebugTextureManagerMixin",
+    "client.DebugVertexBufferMixin",
+    "client.DebugVertexFormatMixin",
+    "client.profiler.GameRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+  

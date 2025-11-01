@@ -1,0 +1,32 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "foundry.veil.mixin.pipeline",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "${mod_id}.refmap.json",
+  "plugin": "foundry.veil.VeilMixinPlugin",
+  "client": [
+    "accessor.PipelineAutoStorageIndexBufferAccessor",
+    "accessor.PipelineBufferSourceAccessor",
+    "accessor.PipelineNativeImageAccessor",
+    "accessor.PipelineReloadableResourceManagerAccessor",
+    "client.PipelineDebugScreenOverlayMixin",
+    "client.PipelineFrustumMixin",
+    "client.PipelineGameRendererMixin",
+    "client.PipelineGlStateManagerMixin",
+    "client.PipelineLevelRendererMixin",
+    "client.PipelineMinecraftMixin",
+    "client.PipelineParticleRenderTypeMixin",
+    "client.PipelinePoseStackMixin",
+    "client.PipelineRenderSystemMixin",
+    "client.PipelineRenderTargetMixin",
+    "client.PipelineShaderInstanceMixin",
+    "client.PipelineTextureManagerMixin",
+    "client.PipelineVertexBufferMixin",
+    "client.PipelineWindowMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+  
